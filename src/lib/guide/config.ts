@@ -22,6 +22,9 @@ export const GUIDE_VERCEL_PREFIX = 'trancemedicine'
 
 export const GUIDE_STYLE = {
   launcher: 'bg-charcoal/95 border-gold/70 hover:border-gold text-parchment',
+  // The button is dark and the panel is light, so the button needs its own text colours.
+  launcherTitle: 'font-heading text-parchment',
+  launcherMuted: 'text-parchment/75',
   panel: 'bg-parchment border-charcoal/30 text-charcoal font-body',
   title: 'font-heading text-charcoal',
   accent: 'text-gold',
