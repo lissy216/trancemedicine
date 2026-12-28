@@ -135,26 +135,14 @@ Body-Centered
 — Session participant
 
 === PAGE: https://trancemedicine.com/legal ===
-Privacy Policy & Terms of Service | Trance Medicine
-Privacy & Terms
-This policy has been reviewed by a Canadian-licensed legal professional. Last updated 2026.
-Data Collection
-Personal information collected includes name, email address, intake form responses, and booking data. Information is collected only when you voluntarily provide it — through the newsletter signup, contact form, session intake, or program enrollment. Information is used solely to deliver the services you have requested.
-Email Communications
-Email addresses are used for newsletter delivery, booking confirmations, and program communications. You can unsubscribe at any time using the link in any email. Email lists are never sold or shared with third parties.
-Booking and Session Data
-Session booking data and intake form responses are stored securely and used only to provide services. Session content is confidential and is not disclosed to third parties except where required by law. Retention periods follow applicable Canadian privacy legislation.
-Cookies and Analytics
-This site uses minimal cookies for functional purposes. Analytics may be collected in aggregate, anonymized form to understand how the site is used. You can manage cookie preferences through your browser settings.
-Third-Party Services
-Third-party services that handle data on this site may include email delivery providers, booking systems, and payment processors. Each operates under its own privacy policy. No sensitive session content is shared with any third-party service.
-This document has been reviewed by a Canadian-licensed legal professional. Last updated 2026.
+Terms of Service | Trance Medicine
+Last updated December 27, 2026.
 Scope of Practice
 Hypnosis services provided here are not therapy, not medical treatment, and not a substitute for professional mental health care. Referrals to appropriate professionals are made when indicated. Clients are responsible for disclosing relevant medical and mental health history during intake.
 Session Policies
-Cancellations require a minimum of 48 hours notice. Late arrivals may result in a shortened session at the full session rate. Sessions are not recorded without explicit consent. Session content is held in confidence by the practitioner within applicable legal and ethical limits.
+Private sessions can be moved with at least 48 hours of notice. Session fees are not refundable. Late arrivals may result in a shortened session at the full session rate. Sessions are not recorded without explicit consent. Session content is held in confidence by the practitioner within applicable legal and ethical limits.
 Program Enrollment
-Enrollment in The Quiet Fire CPH program is subject to the terms provided at the time of enrollment. Refund policies, completion requirements, and deferral options are outlined in the enrollment agreement. Course materials remain the intellectual property of Trance Medicine and may not be reproduced or distributed without written permission.
+Enrollment in The Quiet Fire CPH program is subject to the terms provided at the time of enrollment. Tuition is not refundable. Completion requirements and deferral options are outlined in the enrollment agreement. Course materials remain the intellectual property of Trance Medicine and may not be reproduced or distributed without written permission.
 Limitation of Liability
 No guarantees of specific outcomes are made for any service, session, or program. Clients and students take full responsibility for their own wellbeing and decisions. Trance Medicine is not liable for decisions made based on information provided through this site or any of its programs.
 

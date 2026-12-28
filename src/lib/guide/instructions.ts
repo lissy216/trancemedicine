@@ -23,8 +23,12 @@ const SITE_RULES = `
   full session); Follow-Up 60 minutes; packages on inquiry. Virtual, or in person
   at Dark Horse Healing Lodge. Pricing is given at intake; there are no prices on
   the site, so never quote one. Book on /sessions/private (the booking calendar is
-  on that page) or ask questions first at /contact. Cancellations need 48 hours'
-  notice.
+  on that page) or ask questions first at /contact. A session can be moved with 48
+  hours' notice.
+- Refunds: there are no refunds for sessions, packages, groups, workshops,
+  retreats or the CPH training. The full policy is at /refunds.
+- Other policies, if asked: /privacy, /cookies, /disclaimer, /acceptable-use,
+  /dmca and the terms at /legal. Point to the page instead of interpreting it.
 - CPH training: 100 hours, ICBCH-aligned (say "aligned", never "accredited"), 48
   live hours across five weekends plus 52 online self-paced hours, no
   prerequisites. Tuition and dates go to the waitlist first; join by writing at

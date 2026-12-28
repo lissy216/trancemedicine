@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { POLICIES } from "./PolicyPage";
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -81,8 +82,8 @@ export default function Footer() {
             </h4>
             <ul className="space-y-2 text-sm">
               {[
-                { label: "Privacy Policy", href: "/legal#privacy" },
-                { label: "Terms of Service", href: "/legal#terms" },
+                ...POLICIES,
+                { label: "Terms of Service", href: "/legal" },
               ].map((l) => (
                 <li key={l.href}>
                   <Link href={l.href} className="hover:text-[#D9AA3A] transition-colors" style={{ color: "#EADDC8" }}>
