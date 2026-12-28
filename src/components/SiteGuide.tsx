@@ -79,8 +79,8 @@ export default function SiteGuide() {
         >
           <span aria-hidden className={`text-lg leading-none ${S.accent}`}>&#10022;</span>
           <span className="flex flex-col">
-            <span className={`text-sm tracking-[0.15em] uppercase ${S.title}`}>{GUIDE.name}</span>
-            <span className={`text-xs ${S.muted}`}>{GUIDE.role}</span>
+            <span className={`text-sm tracking-[0.15em] uppercase ${S.launcherTitle}`}>{GUIDE.name}</span>
+            <span className={`text-xs ${S.launcherMuted}`}>{GUIDE.role}</span>
           </span>
         </button>
       )}
