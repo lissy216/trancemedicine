@@ -164,6 +164,12 @@ export default function PrivateSessions() {
           <p className="mt-6 text-xs text-center" style={{ color: "#B38A32" }}>
             Pricing provided at intake. Virtual and in-person available.
           </p>
+          <p className="mt-2 text-xs text-center" style={{ color: "#EADDC8" }}>
+            Sessions are not refundable. With 48 hours of notice, we will move yours to another time.{" "}
+            <Link href="/refunds" className="underline">
+              Refund policy
+            </Link>
+          </p>
         </div>
       </section>
 

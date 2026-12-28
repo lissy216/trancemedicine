@@ -67,7 +67,7 @@ const categories = [
       },
       {
         q: "How do I cancel or reschedule a session?",
-        a: "Cancellation and rescheduling policies are provided at the time of booking. Please provide at least 48 hours notice for cancellations.",
+        a: "Write to us through the contact page at least 48 hours before your session and we will move it to another time. Sessions are not refundable. The Refund Policy, linked at the bottom of every page, has the details.",
       },
     ],
   },
